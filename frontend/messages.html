@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages • Instagram</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+  <div class="messages-page">
+    <div class="messages-sidebar" id="messages-sidebar">
+      <div class="messages-sidebar__header">
+        <h2>Messages</h2>
+        <div class="messages-sidebar__search">
+          <input type="text" id="conversation-search" placeholder="Search messages...">
+        </div>
+      </div>
+      <div id="conversation-list"></div>
+    </div>
+    <div class="chat-area" id="chat-area">
+      <div class="chat-area__empty" id="chat-empty">
+        <div class="chat-area__empty-icon"><i class="far fa-paper-plane"></i></div>
+        <h3 style="font-size:22px;font-weight:300;">Your Messages</h3>
+        <p style="font-size:14px;">Send private messages to a friend</p>
+        <button class="btn btn--primary" onclick="openNewConversation()">Send Message</button>
+      </div>
+      <div id="chat-active" class="hidden" style="display:flex;flex-direction:column;height:100%;">
+        <div class="chat-area__header">
+          <button class="chat-area__back" onclick="closeChat()"><i class="fas fa-chevron-left"></i></button>
+          <div class="chat-area__avatar" id="chat-avatar">
+            <img src="https://ui-avatars.com/api/?name=U&background=ddd&color=666&size=36" alt="">
+          </div>
+          <div>
+            <div class="chat-area__name" id="chat-name"></div>
+            <div class="chat-area__online" id="chat-online"></div>
+          </div>
+        </div>
+        <div class="chat-area__messages" id="chat-messages"></div>
+        <div class="chat-area__input">
+          <div class="chat-area__input-inner">
+            <button class="chat-area__input-btn"><i class="far fa-smile"></i></button>
+            <input type="text" id="chat-input" placeholder="Message..." autocomplete="off">
+            <button class="chat-area__input-btn"><i class="fas fa-image" onclick="document.getElementById('chat-file-input').click()"></i></button>
+            <input type="file" id="chat-file-input" style="display:none" accept="image/*,video/*">
+          </div>
+          <button class="chat-area__send-btn" id="chat-send-btn" onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/createPost.js"></script>
+  <script src="js/messages.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>

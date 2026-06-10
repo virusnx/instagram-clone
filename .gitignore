@@ -1,0 +1,46 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+*.so
+
+# Virtual environment
+venv/
+.venv/
+*.venv
+
+# Pytest
+.pytest_cache/
+
+# Django logs
+backend/logs/
+
+# Django
+backend/staticfiles/
+backend/media/
+*.sqlite3
+*.db
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+
+# OS
+Thumbs.db
+.DS_Store

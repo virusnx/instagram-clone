@@ -1,0 +1,21 @@
+{
+  "name": "Instagram Clone",
+  "short_name": "InstaClone",
+  "description": "A full-featured Instagram clone built with Django REST Framework",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0095f6",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=IC&background=0095f6&color=fff&size=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=IC&background=0095f6&color=fff&size=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
